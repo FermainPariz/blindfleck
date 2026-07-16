@@ -1,3 +1,5 @@
+*Fiktives Beispieldokument mit absichtlich eingebauten Schwächen. Alle Firmen, Personen, Adressen und Zahlen sind frei erfunden; Ähnlichkeiten mit realen Unternehmen wären zufällig und sind nicht beabsichtigt.*
+
 # Angebot: Website-Relaunch
 
 **PixelWerk Media GbR** · Musterstraße 12 · 48143 Münster
