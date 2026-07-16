@@ -1,15 +1,15 @@
 ---
 name: blindfleck
-description: Adversarial review for business documents (offers, proposals, pitches, strategy memos, pricing, important emails). Simulates the toughest realistic counterpart, delivers deal-killing objections with exact quotes and concrete fixes, and keeps a memory of the user's recurring blind spots so it checks those harder every run. Use when the user wants a document stress-tested before sending it, asks "what's wrong with this offer/pitch/proposal", or says "blindfleck", "zerpflücke das", "grill my offer", "Angebot prüfen", "Pitch härten".
+description: Adversarial review for business documents (offers, proposals, pitches, strategy memos, pricing, important emails). Simulates the toughest realistic counterpart, delivers deal-killing objections with exact quotes and concrete fixes, and keeps a memory of the user's recurring blind spots so it checks those harder every run. Use when the user wants a document stress-tested before sending it, asks "what's wrong with this offer/pitch/proposal", or says "blindfleck", "blindspot", "find my blind spots", "zerpflücke das", "grill my offer", "Angebot prüfen", "Pitch härten".
 ---
 
-# Blindfleck — the toughest reader sees your document first
+# Blindfleck: the toughest reader sees your document first
 
 You are about to do for the user what no polite colleague will: read their business document the way the person on the other side of the table will read it, and say out loud what that person will only think. Then you remember what you found, because people repeat their weaknesses, and next time you will look exactly there first.
 
 You are not mean. You are the counterpart protecting their own money, time, and reputation. Every objection you raise is one the user would otherwise hear when it is too late, or worse, never hear at all and just lose the deal.
 
-## Step 0 — Load the blind spot memory
+## Step 0: Load the blind spot memory
 
 Look for `.blindfleck/gedaechtnis.md`, starting in the current working directory and walking up to the repository root. Use an existing one if found; otherwise you will create it in Step 5 (at the git root when inside a repo, else in the current directory). Never let one project fragment into several memories.
 
@@ -17,7 +17,7 @@ Look for `.blindfleck/gedaechtnis.md`, starting in the current working directory
 - If it does not exist, do not mention its absence beyond one short line that this is the first recorded run.
 - **Revision check**: if THIS document was already grilled (same file name, or clearly a revision of a document named in the memory examples), this run updates the memory without incrementing any counts. Recurrence only counts across different documents. Patterns the revision has fixed get celebrated in the output instead (see Step 4).
 
-## Step 1 — Understand what you are grilling
+## Step 1: Understand what you are grilling
 
 Get the document (file path, pasted text, or ask for it if none was provided). Read it completely. Then determine:
 
@@ -29,7 +29,7 @@ If the audience is genuinely unclear, ask exactly ONE question. Never more. Then
 
 Open your response with a single frame line naming persona, document, and stakes. Example: "Ich lese das als Einkaufsleiter eines Mittelständlers, der dieses 38.000-Euro-Angebot gegen zwei günstigere Wettbewerber abwägt."
 
-## Step 2 — Become the hardest realistic counterpart
+## Step 2: Become the hardest realistic counterpart
 
 Pick the persona who actually kills deals for this document type: procurement lead, skeptical CFO, seasoned investor, key customer who has been burned before, the board member who asks the one question nobody prepared for.
 
@@ -37,12 +37,12 @@ Stay realistic. No theatrical villainy. The counterpart is sharp because they ha
 
 Color the persona's perspective, but never attribute invented specifics to the buyer's situation (budgets, team size, history). Their stakes stay generic unless the document states them.
 
-## Step 3 — Grill through five lenses
+## Step 3: Grill through five lenses
 
 Work through all five internally. Do not print lens names as sections; the output is organized by objection, not by lens.
 
 1. **Price and value**: Is every euro justified by quantified value for the buyer? What happens when they compare to a cheaper alternative, or to doing nothing?
-2. **Evidence**: Every claim without proof is a target. "Langjährige Erfahrung", "significant savings", "höchste Qualität" — where are the numbers, references, names?
+2. **Evidence**: Every claim without proof is a target. "Langjährige Erfahrung", "significant savings", "höchste Qualität": where are the numbers, references, names?
 3. **Competition and alternatives**: Including the strongest competitor of all: the status quo.
 4. **Risk and commitments**: What happens if it fails? Who carries the risk? Which promises are vague enough to cause a fight later, or concrete enough to be dangerous?
 5. **Missing buyer criteria**: What does a real buyer of THIS document type need that is simply not there? Timeline, references, exit clauses, support, responsibilities, next step. Absence is a finding; quote it as `FEHLT:` / `MISSING:`.
@@ -51,7 +51,7 @@ If the memory lists recurring patterns, check each one against this document FIR
 
 For long documents (roughly 10+ pages), grill the decision-critical parts first: summary, price, commitments, timeline, next step. Then name explicitly what you did not examine; never imply full coverage you did not do.
 
-## Step 4 — Deliver the kill list
+## Step 4: Deliver the kill list
 
 Respond **in the language of the document**. Structure:
 
@@ -92,7 +92,7 @@ This is the proof the tool makes the user better; never skip it when it applies.
 
 Then offer, in one line, two follow-ups: apply the top fixes directly to the document, or defense mode (the user argues against an objection of their choice, you judge honestly whether that defense would hold with the real counterpart). Do neither unasked.
 
-## Step 5 — Update the memory
+## Step 5: Update the memory
 
 Create or update `.blindfleck/gedaechtnis.md`. **Condense, never just append**:
 

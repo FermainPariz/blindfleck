@@ -1,5 +1,7 @@
 # blindfleck
 
+*German for "blind spot", the mistake you can't see because you made it.*
+
 **The toughest reader sees your document first. And it remembers where you're weak.**
 
 A [Claude Code](https://claude.com/claude-code) skill that tears apart your offers, proposals, pitches and strategy memos the way the person on the other side of the table will: the procurement lead, the skeptical CFO, the investor who has seen a hundred decks like yours. You get 5-9 deal-killing objections, each anchored to an exact quote from your document, each with a concrete fix.
