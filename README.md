@@ -64,6 +64,13 @@ blindfleck stores your recurring patterns in `.blindfleck/gedaechtnis.md` in you
 - **Commit it** to share blind spots with your team ("we always forget the next step").
 - **Or add `.blindfleck/` to `.gitignore`** to keep your profile private.
 
+## Not using Claude?
+
+The skill is instructions, not code, so it is not locked to one AI:
+
+- **Other agent CLIs** (OpenAI Codex, Gemini CLI, opencode, ...): any agent that can read and write files can run it. Tell it: *"Read skills/blindfleck/SKILL.md and follow it for the document X."* The blind spot memory works there too.
+- **Plain chat AIs** (ChatGPT, Gemini, Mistral, Claude in the browser): use [universal/PROMPT.md](universal/PROMPT.md), a copy-paste version. You keep the blind spot profile yourself and paste it back next time; same learning loop, manual memory.
+
 ## Honest limits
 
 - blindfleck argues from what is (and is not) on the page. It never invents market numbers or competitor prices.
@@ -83,6 +90,8 @@ Das Besondere: **blindfleck führt Buch.** Deine Schwächen wiederholen sich, es
 **Installation:** Repo klonen, Ordner `skills/blindfleck` nach `~/.claude/skills/` kopieren (siehe oben).
 
 **Nutzung:** `/blindfleck mein-angebot.md` oder einfach "Zerpflück mein Angebot". Antwort kommt auf Deutsch, wenn dein Dokument deutsch ist.
+
+**Ohne Claude?** Geht auch. Jeder datei-fähige Agent (OpenAI Codex, Gemini CLI, ...) kann die SKILL.md direkt ausführen ("Lies skills/blindfleck/SKILL.md und wende sie auf X an"), inklusive Gedächtnis. Für ChatGPT und andere Chat-KIs gibt es [universal/PROMPT.md](universal/PROMPT.md) als Copy-Paste-Version: Profil-Block aufheben, beim nächsten Mal mit einfügen, gleicher Lern-Loop.
 
 **Grenzen:** blindfleck erfindet keine Zahlen und beurteilt keine Rechtsfragen (rechtlich riskante Stellen werden markiert mit dem Hinweis, sie anwaltlich prüfen zu lassen).
 
