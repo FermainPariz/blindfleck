@@ -17,6 +17,10 @@ And here is the part no other review tool does: **blindfleck keeps a memory.** Y
 
 And when a former blind spot stops showing up, it tells you that too: `✅ Behoben: Kein nächster Schritt definiert (war 2x)`. The tool gets sharper the more you use it, and so do you. That's the whole point.
 
+![blindfleck demo](assets/demo.gif)
+
+Full example runs: [English proposal](examples/example-output-en.md) · [German offer, second run with recurrence tags](examples/beispiel-output.md)
+
 ![blindfleck in action](assets/screenshot.png)
 
 ## Why

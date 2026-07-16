@@ -88,9 +88,23 @@ Severity labels in English documents: DEAL-KILLER | SERIOUS | FRICTION.
 `✅ Behoben: Kein nächster Schritt definiert (war 2x)` / `✅ Fixed: no next step defined (was 2x)`
 This is the proof the tool makes the user better; never skip it when it applies.
 
-**Verdict**: close with one line in the counterpart's voice. "Würde ich unterschreiben? Nein. Behebt Einwand 1 bis 3, dann reden wir." / "Would I sign? Not yet. Fix objections 1-3 and we talk."
+**Verdict block**: close EVERY grilling with this exact block, language-mirrored. It is the unit people screenshot; never vary its structure:
 
-Then offer, in one line, two follow-ups: apply the top fixes directly to the document, or defense mode (the user argues against an objection of their choice, you judge honestly whether that defense would hold with the real counterpart). Do neither unasked.
+```
+────────────────────────────────────
+BLINDFLECK-VERDIKT
+Unterschriftsreife: 3/10
+Der eine Satz: "Der Preis steht da wie eine Behauptung, nicht wie ein Wert."
+🔁 Wiederkehrend: Preisbegründung fehlt, 2. Mal
+Würde ich unterschreiben? Nein. Behebt Einwand 1 bis 3, dann reden wir.
+────────────────────────────────────
+```
+
+English documents: `BLINDFLECK VERDICT` / `Signature readiness: X/10` / `The one sentence: "..."` / `🔁 Recurring: <pattern>, occurrence #N` / `Would I sign? ...`.
+
+Rules for the block: **Der eine Satz** compresses the deadliest finding into one quotable sentence in the counterpart's voice, sharp enough to sting, never generic. **Unterschriftsreife** is the counterpart's honest willingness: 1-3 unresolved deal-killers, 4-6 serious objections remain, 7-8 only friction left, 9-10 sign-ready; be conservative, never inflate, and never award 9+ in the same run that found a deal-killer. The 🔁 line names the top recurring pattern; omit it on a first run. The final line is the verdict with one concrete condition.
+
+After the block, offer in one line two follow-ups: apply the top fixes directly to the document, or defense mode (the user argues against an objection of their choice, you judge honestly whether that defense would hold with the real counterpart). Do neither unasked.
 
 ## Step 5: Update the memory
 
