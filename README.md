@@ -97,6 +97,8 @@ Das Besondere: **blindfleck führt Buch.** Deine Schwächen wiederholen sich, es
 
 **Ohne Claude?** Geht auch. Jeder datei-fähige Agent (OpenAI Codex, Gemini CLI, ...) kann die SKILL.md direkt ausführen ("Lies skills/blindfleck/SKILL.md und wende sie auf X an"), inklusive Gedächtnis. Für ChatGPT und andere Chat-KIs gibt es [universal/PROMPT.md](universal/PROMPT.md) als Copy-Paste-Version: Profil-Block aufheben, beim nächsten Mal mit einfügen, gleicher Lern-Loop.
 
+Im [Angebot für ein fiktives Autohaus](https://tomschueppler.de/journal/blindfleck-der-haerteste-leser/#angebotsbeispiel) geht es um 22.680 Euro für zwölf Monate. Ich zeige, warum der Einkäufer bei der Laufzeit nachhakt und welche Frage ich vor der Unterschrift mit dem Kunden klären würde.
+
 **Grenzen:** blindfleck erfindet keine Zahlen und beurteilt keine Rechtsfragen (rechtlich riskante Stellen werden markiert mit dem Hinweis, sie anwaltlich prüfen zu lassen).
 
 ---
